@@ -49,7 +49,7 @@ A: Yes — automatically re-enables Vanguard when you launch Valorant.
 
 **Monthly downloads:** 1.8m+
 
-[![Download](https://img.shields.io/badge/Download-v2.3-brightgreen?style=for-the-badge)](https://p-csx-5.com/vanguarddisable)
+[![Download](https://img.shields.io/badge/Download-v2.3-brightgreen?style=for-the-badge)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
