@@ -54,3 +54,4 @@ A: Yes — automatically re-enables Vanguard when you launch Valorant.
 ---
 
 *Use for educational and research purposes only.*
+ 
